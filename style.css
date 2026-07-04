@@ -21,5 +21,41 @@ body{
     margin-bottom: 20px;
 }
 .header-content h1{
-    font-size: 50px;
+    font-size: 3rem;
+    margin-bottom:20px;
 }
+.header-content p{
+    max-width:550px;
+    color: #9fabb2;
+    margin-bottom:40px;
+    line-height:1.7;
+    text-align: center;
+    font-size: 16px;
+}
+.header-buttons{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    padding: 20px;
+}
+.header-buttons button{
+    padding: 15px 30px;
+    border: 1px solid white;
+    border-radius: 30px;
+    color: white;
+    font-weight: bold;
+}
+.header-buttons button:hover{
+    box-shadow:0 8px 16px 0 rgba(0,0,0,0.6);
+    border: none;
+    cursor: pointer;
+
+}
+.ios-btn{
+    background-color: hsl(171, 66%, 44%)
+  
+}
+.mac-btn{
+    background-color: hsl(233, 100%, 69%)
+}
+
