@@ -1,9 +1,19 @@
 @import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;600&display=swap');
 
-body{
+body {
     font-family: "Bai Jamjuree", sans-serif;
 }
-.header-content{
+
+p {
+    max-width: 600px;
+    text-align: center;
+    font-size: 18px;
+    color: hsl(201, 11%, 66%);
+    line-height: 1.7;
+
+}
+
+.header-content {
     background-image: url("images/bg-header-desktop.png");
     background-repeat: no-repeat;
     background-size: cover;
@@ -14,48 +24,150 @@ body{
     align-items: center;
     justify-content: center;
     padding: 40px 20px;
-  
+
 }
-.header-content img{
+
+.header-content img {
     width: 100px;
     margin-bottom: 20px;
 }
-.header-content h1{
+
+.header-content h1 {
     font-size: 3rem;
-    margin-bottom:20px;
+    margin-bottom: 20px;
+    color: hsl(210, 10%, 33%);
 }
-.header-content p{
-    max-width:550px;
+
+.header-content p {
+    max-width: 550px;
     color: #9fabb2;
-    margin-bottom:40px;
-    line-height:1.7;
+    margin-bottom: 40px;
+    line-height: 1.7;
     text-align: center;
     font-size: 16px;
+    color: hsl(201, 11%, 66%);
 }
-.header-buttons{
+
+.header-buttons {
     display: flex;
     flex-direction: row;
     gap: 15px;
     padding: 20px;
 }
-.header-buttons button{
+
+.header-buttons button {
     padding: 15px 30px;
     border: 1px solid white;
     border-radius: 30px;
     color: white;
     font-weight: bold;
 }
-.header-buttons button:hover{
-    box-shadow:0 8px 16px 0 rgba(0,0,0,0.6);
+
+.header-buttons button:hover {
+    box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.6);
     border: none;
     cursor: pointer;
 
 }
-.ios-btn{
+
+.ios-btn {
     background-color: hsl(171, 66%, 44%)
-  
 }
-.mac-btn{
+
+.mac-btn {
     background-color: hsl(233, 100%, 69%)
 }
 
+.main-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 20px;
+}
+
+.main-content h2 {
+    font-size: 35px;
+    color: hsl(210, 10%, 33%);
+}
+
+
+.flex-section {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0;
+}
+
+.flex-section img {
+    max-width: 60%;
+    height: 100%;
+}
+
+.flex-section div {
+    max-width: 60%;
+    padding-left: 85px;
+    padding-right: 50px;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.flex-section div h3 {
+    color: hsl(210, 10%, 33%);
+    font-size: 24px;
+
+}
+
+.flex-section div p {
+    color: hsl(201, 11%, 66%);
+    line-height: 1.7;
+    margin-bottom: 40px;
+
+}
+
+.workflow-flex {
+    display: flex;
+    flex-direction: row;
+    margin: 0 100px;
+    justify-content: center;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.workflow-flex h3 {
+    color: hsl(210, 10%, 33%);
+    font-size: 24px;
+}
+
+.sec {
+    flex: 1;
+    max-width: 350px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+}
+
+.sec img {
+    width: 50px;
+    
+    margin-bottom: 30px;
+}
+
+.sec h3 {
+    margin: 0 0 20px;
+}
+
+.sec p {
+    margin: 0;
+    line-height: 1.8;
+}
+.companies{
+    display: flex;
+    flex-direction: row;
+    margin: 200px 0;
+    height: 45px;
+    justify-content:space-around;
+
+
+}
